@@ -1,6 +1,6 @@
 # ClearSky Weather Privacy Policy
 
-**Effective date:** October 27, 2026  
+**Effective date:** December 2, 2026  
 **App:** ClearSky Weather for Android (com.appodyssey.clearsky), including HailX Pro  
 **Developer:** App Odyssey  
 **Contact:** app.odyssey.us@gmail.com
@@ -30,12 +30,12 @@ City and ZIP search uses data built into the app, so what you type in search nev
 You can delete saved places in the app, clear the app's storage in Android settings, or uninstall the app to remove all of it. If Android backup is turned on, Android may include the app's settings and saved places in your own device backup, which Google handles under your Google account settings. We can't see those backups.
 
 ## Location
-ClearSky Weather uses your phone's location only while you're using the app:
+ClearSky Weather uses your phone's location in two optional ways:
 
-- **"My location":** when you allow it, the app asks Android for your approximate location to show weather where you are. It's used to look up the forecast and alerts for that spot.
-- **No background location:** the app doesn't request the "Allow all the time" location permission. Widgets and notifications use your saved places or the last place you viewed in the app.
+- **While you're using the app:** when you allow it, the app asks Android for your location to show weather where you are. It's used to look up the forecast and alerts for that spot.
+- **When the app is closed:** if you have a home-screen widget or have turned on hail or weather alerts, the app may ask for permission to use location "all the time." If you allow it, a background check about every 30 minutes can use the phone's last-known location to keep the widget and those alerts updated for your current area. If you don't allow it, widgets and alerts keep using the last place saved in the app.
 
-Location is optional. You can search for a city or ZIP code instead, and you can turn location access off at any time in Android settings.
+Location is optional. You can turn background updates off in ClearSky Settings, or turn location access off in Android settings. You can also search for a city or ZIP code instead of using your location.
 
 On many phones, Android gets your location through Google Play services, under Google's own privacy policy.
 
